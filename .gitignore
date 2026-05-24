@@ -25,3 +25,10 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Local environment and editor state
+.claude/settings.local.json
+
+# Generated test output
+playwright-report/
+test-results/
